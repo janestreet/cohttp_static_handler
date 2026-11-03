@@ -3,4 +3,4 @@
  (libraries async cohttp-async cohttp_static_handler core
    expect_test_helpers_async expect_test_helpers_core filesystem_async)
  (preprocess
-  (pps ppx_jane)))
+  (pps ppx_jane ppx_string)))
